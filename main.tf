@@ -7,11 +7,11 @@ terraform {
       version = "~> 6.0"
     }
   }
-
+# edit "bucket" and "region" arguments to appropriate values
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket       = "rinnegan-data-files-dec14"
     key          = "actions/state"
-    region       = "us-east-2"
+    region       = "us-east-1"
     use_lockfile = true
     encrypt      = true
   }
