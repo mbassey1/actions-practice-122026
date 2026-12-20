@@ -7,7 +7,7 @@ terraform {
       version = "~> 6.0"
     }
   }
-# edit "bucket" and "region" arguments to appropriate values
+  # edit "bucket" and "region" arguments to appropriate values
   backend "s3" {
     bucket       = "rinnegan-data-files-dec13"
     key          = "actions/state"
