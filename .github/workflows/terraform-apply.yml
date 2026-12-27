@@ -1,7 +1,7 @@
 # The name of the workflow as it will appear in GitHub 
 name: Deploy Infrastructure with Terraform 
 
-# Defines what events trigger this workflow to run 
+# Defines what events will trigger this workflow to run 
 on:
   #Run workflow when code is pushed to main branch 
   push:
